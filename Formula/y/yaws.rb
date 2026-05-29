@@ -5,8 +5,8 @@ class Yaws < Formula
   head "https://github.com/erlyaws/yaws.git", branch: "master"
 
   stable do
-    url "https://github.com/erlyaws/yaws/archive/refs/tags/yaws-2.2.0.tar.gz"
-    sha256 "39318736472c165d4aec769c89ac4edfe3cab7ff7759f32de0a4e699ef6c88e8"
+    url "https://github.com/erlyaws/yaws/archive/refs/tags/yaws-2.3.0.tar.gz"
+    sha256 "13cbe85d67c9e95e5d5241fe80cf0be3de5cdff4648eec76541c705fe6d8d08f"
 
     # Backport support to build with Erlang 29
     patch do
